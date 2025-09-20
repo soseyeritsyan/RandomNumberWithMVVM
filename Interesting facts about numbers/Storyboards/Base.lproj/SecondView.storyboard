@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="2Jr-JD-uph">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Detail View Controller-->
+        <scene sceneID="D2t-3E-tPj">
+            <objects>
+                <viewController id="2Jr-JD-uph" customClass="DetailViewController" customModule="Interesting_facts_about_numbers" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="n4Y-d0-YZF">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="XpV-27-G9m">
+                                <rect key="frame" x="16" y="374.33333333333331" width="361" height="103.33333333333331"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tsa-CU-Mga">
+                                        <rect key="frame" x="126.33333333333334" y="0.0" width="108.66666666666666" height="51.333333333333336"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="43"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sdt-EQ-0Ky">
+                                        <rect key="frame" x="145" y="67.333333333333371" width="71" height="36"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gPS-48-VKJ"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="XpV-27-G9m" firstAttribute="centerY" secondItem="n4Y-d0-YZF" secondAttribute="centerY" id="67G-Z9-tR6"/>
+                            <constraint firstItem="XpV-27-G9m" firstAttribute="centerX" secondItem="n4Y-d0-YZF" secondAttribute="centerX" id="FIw-DN-hjt"/>
+                            <constraint firstItem="XpV-27-G9m" firstAttribute="top" relation="greaterThanOrEqual" secondItem="gPS-48-VKJ" secondAttribute="top" constant="16" id="Khk-CQ-bm9"/>
+                            <constraint firstItem="gPS-48-VKJ" firstAttribute="trailing" secondItem="XpV-27-G9m" secondAttribute="trailing" constant="16" id="TpE-OM-vvf"/>
+                            <constraint firstItem="XpV-27-G9m" firstAttribute="leading" secondItem="gPS-48-VKJ" secondAttribute="leading" constant="16" id="htt-6K-E1p"/>
+                            <constraint firstItem="gPS-48-VKJ" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="XpV-27-G9m" secondAttribute="bottom" constant="16" id="wDk-4m-KNe"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="PKZ-Th-aKr"/>
+                    <connections>
+                        <outlet property="factLabel" destination="sdt-EQ-0Ky" id="Kcb-lP-3kg"/>
+                        <outlet property="numberLabel" destination="tsa-CU-Mga" id="HGE-2Z-ZuR"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9jm-5E-H7S" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="863" y="4"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

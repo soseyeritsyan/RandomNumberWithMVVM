@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="yiH-f3-ZuL">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Main View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="MainViewController" customModule="Interesting_facts_about_numbers" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Jju-l6-elm">
+                                <rect key="frame" x="0.0" y="162" width="393" height="622"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wgs-8M-cF1">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="307"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enter number to get fact about it or get fact about random number" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bNL-mi-BpB">
+                                                <rect key="frame" x="24" y="16" width="345" height="63"/>
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter number" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="eEk-lH-qpq">
+                                                <rect key="frame" x="24" y="115" width="345" height="44"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="f9I-GR-awk"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                                <connections>
+                                                    <outlet property="delegate" destination="BYZ-38-t0r" id="9QQ-w4-a0r"/>
+                                                </connections>
+                                            </textField>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="3KF-od-YRK">
+                                                <rect key="frame" x="24" y="195" width="345" height="96"/>
+                                                <subviews>
+                                                    <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hE7-eg-mxI">
+                                                        <rect key="frame" x="0.0" y="0.0" width="345" height="44"/>
+                                                        <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="44" id="RjO-4x-TdG"/>
+                                                        </constraints>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Get fact">
+                                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        </state>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="12"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <connections>
+                                                            <action selector="getNumberFactAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="nOo-0k-d1F"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OZ9-6L-PCi">
+                                                        <rect key="frame" x="0.0" y="52" width="345" height="44"/>
+                                                        <color key="backgroundColor" name="AccentColor"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Get fact about random number">
+                                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        </state>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="12"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <connections>
+                                                            <action selector="getRandomFactAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="q9O-SP-RBs"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="secondarySystemFillColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="3KF-od-YRK" secondAttribute="trailing" constant="24" id="0vI-pP-TrX"/>
+                                            <constraint firstItem="3KF-od-YRK" firstAttribute="leading" secondItem="wgs-8M-cF1" secondAttribute="leading" constant="24" id="GJM-5W-UpH"/>
+                                            <constraint firstItem="bNL-mi-BpB" firstAttribute="top" secondItem="wgs-8M-cF1" secondAttribute="top" constant="16" id="MDw-QV-peo"/>
+                                            <constraint firstItem="bNL-mi-BpB" firstAttribute="leading" secondItem="wgs-8M-cF1" secondAttribute="leading" constant="24" id="PWP-Q8-LmG"/>
+                                            <constraint firstItem="eEk-lH-qpq" firstAttribute="top" secondItem="bNL-mi-BpB" secondAttribute="bottom" constant="36" id="Wvf-dT-stp"/>
+                                            <constraint firstItem="3KF-od-YRK" firstAttribute="top" secondItem="eEk-lH-qpq" secondAttribute="bottom" constant="36" id="eQb-fn-vYA"/>
+                                            <constraint firstItem="eEk-lH-qpq" firstAttribute="leading" secondItem="wgs-8M-cF1" secondAttribute="leading" constant="24" id="hQi-cC-8a1"/>
+                                            <constraint firstItem="eEk-lH-qpq" firstAttribute="centerX" secondItem="wgs-8M-cF1" secondAttribute="centerX" id="mD3-KR-RmV"/>
+                                            <constraint firstAttribute="trailing" secondItem="bNL-mi-BpB" secondAttribute="trailing" constant="24" id="mDZ-mb-WAa"/>
+                                            <constraint firstAttribute="bottom" secondItem="3KF-od-YRK" secondAttribute="bottom" constant="16" id="n8t-2n-rRH"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yKM-B3-ovn">
+                                        <rect key="frame" x="0.0" y="315" width="393" height="307"/>
+                                        <subviews>
+                                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="sYS-q5-oAg">
+                                                <rect key="frame" x="0.0" y="0.0" width="393" height="307"/>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <connections>
+                                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="PtA-kP-Tck"/>
+                                                    <outlet property="delegate" destination="BYZ-38-t0r" id="i9P-FA-uf5"/>
+                                                </connections>
+                                            </tableView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="sYS-q5-oAg" secondAttribute="trailing" id="AMx-EK-MGY"/>
+                                            <constraint firstItem="sYS-q5-oAg" firstAttribute="top" secondItem="yKM-B3-ovn" secondAttribute="top" id="Fhg-bP-9KK"/>
+                                            <constraint firstItem="sYS-q5-oAg" firstAttribute="leading" secondItem="yKM-B3-ovn" secondAttribute="leading" id="MSO-P1-cYw"/>
+                                            <constraint firstAttribute="bottom" secondItem="sYS-q5-oAg" secondAttribute="bottom" id="Yri-vr-fhC"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Jju-l6-elm" secondAttribute="bottom" id="04B-sm-ku6"/>
+                            <constraint firstItem="Jju-l6-elm" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="cQr-vh-PeU"/>
+                            <constraint firstItem="Jju-l6-elm" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="exb-eJ-uVM"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Jju-l6-elm" secondAttribute="trailing" id="v5N-a3-iC5"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="lwp-ka-nE7"/>
+                    <connections>
+                        <outlet property="numberTextField" destination="eEk-lH-qpq" id="5yN-DQ-Awz"/>
+                        <outlet property="tableView" destination="sYS-q5-oAg" id="vaF-wp-CT4"/>
+                        <segue destination="55y-G3-WP4" kind="show" identifier="showDetailSegue" id="Rw7-ZQ-0Hx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="910.68702290076328" y="3.5211267605633805"/>
+        </scene>
+        <!--SecondView-->
+        <scene sceneID="of3-ZQ-rMU">
+            <objects>
+                <viewControllerPlaceholder storyboardName="SecondView" id="55y-G3-WP4" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="hoX-dE-PgU"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="9Ey-DQ-H28" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1788.5496183206105" y="3.5211267605633805"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="WKS-YQ-pnV">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="yiH-f3-ZuL" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="NQ5-1L-QGn">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="bmk-ZU-aj5"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="o0M-U2-7Ht" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-16.030534351145036" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.46000000000000002" blue="0.89000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondarySystemFillColor">
+            <color red="0.47058823529999999" green="0.47058823529999999" blue="0.50196078430000002" alpha="0.16" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.47843137250000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
